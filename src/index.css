@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap');
+
+@import "tailwindcss";
+
+
+@theme {
+  --font-sans: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: 'Space Mono', SFMono-Regular, Consolas, monospace;
+
+  --color-navy-dark: #020c1b;
+  --color-navy-bg: #061B3A;
+  --color-navy-card: #0a264a;
+  --color-navy-light: #112240;
+  --color-mint: #64ffda;
+  --color-mint-light: rgba(100, 255, 218, 0.1);
+  --color-mint-border: rgba(100, 255, 218, 0.3);
+  --color-text-primary: #ccd6f6;
+  --color-text-secondary: #8892b0;
+  --color-text-muted: #64748b;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #020c1b;
+}
+::-webkit-scrollbar-thumb {
+  background: #112240;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #64ffda;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #061B3A;
+  color: #ccd6f6;
+  font-family: 'Outfit', sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Selection Color */
+::selection {
+  background-color: rgba(100, 255, 218, 0.2);
+  color: #64ffda;
+}
+
+/* Base custom classes */
+.glassmorphism {
+  background: rgba(6, 27, 58, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(100, 255, 218, 0.1);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #ccd6f6 40%, #64ffda 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.timeline-dot::after {
+  content: '';
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background-color: #64ffda;
+  border-radius: 50%;
+  left: -4px;
+  top: 8px;
+  box-shadow: 0 0 8px #64ffda;
+}
+
+.glow-hover {
+  transition: all 0.3s ease-in-out;
+}
+
+.glow-hover:hover {
+  box-shadow: 0 0 20px rgba(100, 255, 218, 0.15);
+  border-color: rgba(100, 255, 218, 0.4);
+  transform: translateY(-2px);
+}
